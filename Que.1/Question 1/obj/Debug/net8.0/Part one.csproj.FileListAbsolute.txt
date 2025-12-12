@@ -1,0 +1,14 @@
+D:\DBS Data\Advance programming CA1\CA#1 Part 1\Part one\bin\Debug\net8.0\Part one.exe
+D:\DBS Data\Advance programming CA1\CA#1 Part 1\Part one\bin\Debug\net8.0\Part one.deps.json
+D:\DBS Data\Advance programming CA1\CA#1 Part 1\Part one\bin\Debug\net8.0\Part one.runtimeconfig.json
+D:\DBS Data\Advance programming CA1\CA#1 Part 1\Part one\bin\Debug\net8.0\Part one.dll
+D:\DBS Data\Advance programming CA1\CA#1 Part 1\Part one\bin\Debug\net8.0\Part one.pdb
+D:\DBS Data\Advance programming CA1\CA#1 Part 1\Part one\obj\Debug\net8.0\Part one.GeneratedMSBuildEditorConfig.editorconfig
+D:\DBS Data\Advance programming CA1\CA#1 Part 1\Part one\obj\Debug\net8.0\Part one.AssemblyInfoInputs.cache
+D:\DBS Data\Advance programming CA1\CA#1 Part 1\Part one\obj\Debug\net8.0\Part one.AssemblyInfo.cs
+D:\DBS Data\Advance programming CA1\CA#1 Part 1\Part one\obj\Debug\net8.0\Part one.csproj.CoreCompileInputs.cache
+D:\DBS Data\Advance programming CA1\CA#1 Part 1\Part one\obj\Debug\net8.0\Part one.dll
+D:\DBS Data\Advance programming CA1\CA#1 Part 1\Part one\obj\Debug\net8.0\refint\Part one.dll
+D:\DBS Data\Advance programming CA1\CA#1 Part 1\Part one\obj\Debug\net8.0\Part one.pdb
+D:\DBS Data\Advance programming CA1\CA#1 Part 1\Part one\obj\Debug\net8.0\Part one.genruntimeconfig.cache
+D:\DBS Data\Advance programming CA1\CA#1 Part 1\Part one\obj\Debug\net8.0\ref\Part one.dll
